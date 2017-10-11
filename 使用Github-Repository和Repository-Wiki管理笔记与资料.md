@@ -39,6 +39,5 @@ $ git config --global core.editor "notepad"
 其中 notepad 可以替换为更好用的 wordpad、notepad++ 等（不过它们在命令行里无法直接访问，得先设置 PATH 变量）。
 
 # 参考资料
-顶顶顶顶
 1. [Markdown Basics](https://help.github.com/articles/markdown-basics/)
 2. [Github Wikis help](https://help.github.com/articles/about-github-wikis/)
